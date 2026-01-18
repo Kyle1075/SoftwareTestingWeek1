@@ -1,0 +1,19 @@
+{
+  "name": "division",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Simple Node project with division calculator and Jest tests",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest"
+  },
+  "keywords": ["division", "calculator", "testing"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/preset-env": "^7.23.9",
+    "babel-jest": "^29.7.0",
+    "jest": "^29.7.0"
+  }
+}
